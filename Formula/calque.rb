@@ -5,15 +5,15 @@
 class Calque < Formula
   desc "Run Modal-shaped code on AWS, unchanged"
   homepage "https://github.com/spore-host/calque"
-  version "0.10.0"
+  version "0.11.0"
   license "Apache-2.0"
 
   depends_on "uv" => :runtime
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/spore-host/calque/releases/download/v0.10.0/calque_0.10.0_darwin_amd64.tar.gz"
-      sha256 "d2ee7934dd7dc080135979dc61c429c2d14a6a72fcd4fad2108f806242112bbe"
+      url "https://github.com/spore-host/calque/releases/download/v0.11.0/calque_0.11.0_darwin_amd64.tar.gz"
+      sha256 "ae460e757a216adf6fb7619afd45b8a684a6d51ec5e5d641295a96d79fe69e70"
 
       define_method(:install) do
         libexec.install "pyast"
@@ -27,8 +27,8 @@ class Calque < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/spore-host/calque/releases/download/v0.10.0/calque_0.10.0_darwin_arm64.tar.gz"
-      sha256 "056f1b1af20658c91cb6d218655002ef39b61be4f81cce5a8a0e8f4176e7cb0c"
+      url "https://github.com/spore-host/calque/releases/download/v0.11.0/calque_0.11.0_darwin_arm64.tar.gz"
+      sha256 "b8d40269c70ad9eded679e81cccb4d14c9931818e21599eb8c3f839516f38307"
 
       define_method(:install) do
         libexec.install "pyast"
@@ -45,8 +45,8 @@ class Calque < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/spore-host/calque/releases/download/v0.10.0/calque_0.10.0_linux_amd64.tar.gz"
-      sha256 "0f851e1eb27f16c0d349c402a7936a666285713e960b5e36949efe392a4ddc6f"
+      url "https://github.com/spore-host/calque/releases/download/v0.11.0/calque_0.11.0_linux_amd64.tar.gz"
+      sha256 "f99cd58ab108a6f111a02f60c87fd0f2afc3848be061f39d062dbb40dca7f8e0"
       define_method(:install) do
         libexec.install "pyast"
         (bin/"calque").write <<~SH
@@ -59,8 +59,8 @@ class Calque < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/spore-host/calque/releases/download/v0.10.0/calque_0.10.0_linux_arm64.tar.gz"
-      sha256 "9b617092cfc30398bcf0fdc0b9d6db7ec2b1eac0d100bdf2d9c6b3cab8c879ef"
+      url "https://github.com/spore-host/calque/releases/download/v0.11.0/calque_0.11.0_linux_arm64.tar.gz"
+      sha256 "8f386a11aa51858564ae8d8fb7286215b11f8f880c46931077ee276e8d51cfc9"
       define_method(:install) do
         libexec.install "pyast"
         (bin/"calque").write <<~SH
